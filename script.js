@@ -6,7 +6,7 @@ loadData();
 if (theme === "dark") {
  document.body.classList.add("dark");
 }
-// Add Item Function
+// ADDING ITEM FN
 function addItem(type) {
  let input, list;
  if (type === "goal") {
